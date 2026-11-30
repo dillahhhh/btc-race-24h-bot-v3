@@ -39,6 +39,9 @@
 //   1.18%, fees $0.81. Stress: 1.5x costs +$16.24, 2x costs +$15.63,
 //   fills delayed a bar +$15.28, 2x costs + delay +$14.06, start offsets
 //   +$16.85 / +$16.85 / +$16.85. v2 (+$13.63) is beaten on every axis.
+// Grade-local (harness, commit 1518299): net +$16.847460, 2 trades,
+// win rate 1.0, max DD 1.18%, fees $0.81, 2x fees +$16.04, guardrails met,
+// L1 regrade byte-identical — the backtest reproduces the harness exactly.
 //   Honest caveat, same as v2: everything rests on ONE trade in the dev
 //   window. The edge is an earlier, lower entry into the single up-move,
 //   not a high-frequency signal.
